@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+memory_store.json
+xhs_output/
+*.egg-info/
+dist/
+build/
+.env
