@@ -1,0 +1,10 @@
+pub mod app;
+pub mod commands;
+pub mod confirm;
+pub mod dashboard;
+pub mod event;
+pub mod render;
+pub mod repl_commands;
+pub mod skill_manager;
+pub mod stream_bridge;
+pub mod theme;

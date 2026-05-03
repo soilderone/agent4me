@@ -1,0 +1,98 @@
+[package]
+name = "agent-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A robust ReAct AI Agent with Harness architecture, Rich TUI, and Xiaohongshu workflow"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+async-stream = "0.3"
+async-trait = "0.1"
+
+# HTTP + Streaming
+reqwest = { version = "0.12", features = ["json", "stream", "rustls-tls"] }
+eventsource-stream = "0.2"
+tokio-stream = "0.1"
+
+# JSON
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# CLI + TUI
+clap = { version = "4", features = ["derive"] }
+ratatui = "0.29"
+crossterm = "0.28"
+inquire = "0.7"
+
+# Storage
+rusqlite = { version = "0.31", features = ["bundled"] }
+indexmap = "2"
+
+# Token counting
+tiktoken-rs = "0.5"
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Config
+dotenvy = "0.15"
+
+# Base64 (image client)
+base64 = "0.22"
+
+# Chrono
+chrono = { version = "0.4", features = ["serde"] }
+
+# YAML parsing (SKILL.md frontmatter)
+serde_yaml = "0.9"
+
+# Glob for skill discovery
+glob = "0.3"
+
+# UUID for session IDs
+uuid = { version = "1", features = ["v4"] }
+
+# URL encoding (used by web_search)
+urlencoding = "2"
+
+# Directories (home dir resolution)
+dirs = "5"
+
+# Skill marketplace
+zip = "2"
+sha2 = "0.10"
+sha1 = "0.10"
+regex = "1"
+
+# HTTP server (gateway)
+axum = "0.7"
+tower-http = { version = "0.5", features = ["cors"] }
+
+# Crypto (gateway signing/encryption)
+hmac = "0.12"
+cbc = "0.1"
+aes = "0.8"
+hex = "0.4"
+
+# XML parsing (WeCom callback)
+quick-xml = { version = "0.31", features = ["serialize"] }
+
+# TOML config file support
+toml = "0.8"
+
+# Lua plugin system
+mlua = { version = "0.9", features = ["lua54", "vendored", "async", "send"] }
+
+# Browser automation
+headless_chrome = "1.0"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util", "macros"] }
+tempfile = "3"
