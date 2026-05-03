@@ -418,6 +418,9 @@ mod tests {
         });
         assert!(p.verify_signature("123", "nonce", "enc", "anything"));
     }
+
+    #[tokio::test]
+    async fn parse_incoming_text_message() {
         let p = WeComPlatform::new(WeComConfig {
             key: "test".into(),
             token: String::new(),
